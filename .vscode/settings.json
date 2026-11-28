@@ -1,0 +1,36 @@
+{
+  // Settings for this repo only (your personal settings stay as they are).
+
+  // Python: Ruff underlines real mistakes as you type. Shift+Alt+F tidies the layout of a
+  // file when YOU ask (not on every save: the repo's files are laid out by hand, with
+  // aligned comments, and an automatic reformat would bury your changes in a big diff).
+  // The Testing panel (beaker icon) shows the exercise tests.
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": false
+  },
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": ["tests", "01_Python", "02_Claude", "03_Input_OpenCV"],
+
+  // Arduino sketches (.ino) are C++: this gives them colours in VS Code.
+  // (Upload them with the Arduino IDE.)
+  "files.associations": {
+    "*.ino": "cpp"
+  },
+
+  // Tidy text files.
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.rulers": [100],
+
+  // Hide clutter that Python makes, from the file explorer.
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.ruff_cache": true
+  },
+
+  // Git: check GitHub for new commits in the background, so Sync shows what's waiting.
+  "git.autofetch": true
+}

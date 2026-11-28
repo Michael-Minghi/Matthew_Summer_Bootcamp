@@ -1,0 +1,76 @@
+# pyproject.toml - the "recipe" for this repository.
+# uv reads this file to know which Python version and which libraries to install
+# into the project's virtual environment (the hidden .venv folder).
+#
+#   uv sync          install / update everything listed here
+#   uv add <name>    add a new library (uv edits this file for you)
+#   uv run <cmd>     run a command inside the environment
+#
+# You rarely edit this file by hand. Let uv do it, then commit the change.
+
+[project]
+name = "matthew-summer-bootcamp"
+version = "0.1.0"
+description = "A two-month bootcamp in Python, OpenCV, TouchDesigner, Arduino and Claude Code for an interactive-architecture thesis."
+readme = "README.md"
+# 3.11 on purpose: TouchDesigner ships with Python 3.11, so code and libraries
+# written here behave the same way inside TouchDesigner.
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy>=1.26",                   # arrays and maths - most other libraries build on it
+    "opencv-contrib-python>=4.10",   # computer vision (the "contrib" build is the one MediaPipe needs)
+    "mediapipe>=0.10.14",            # Google's ready-made hand / body / face trackers
+    "python-osc>=1.9",               # Open Sound Control: how Python talks to TouchDesigner
+    "pyserial>=3.5",                 # serial over USB: how Python talks to an Arduino
+    "matplotlib>=3.8",               # quick plots and drawings
+    "compas>=2.0",                   # computational framework for architecture (ETH Zurich)
+]
+
+[dependency-groups]
+# Tools for developing and checking code. `uv sync` installs these too.
+dev = [
+    "pytest>=8",   # runs the tests that check your exercises
+    "ruff>=0.6",   # finds mistakes and formats code
+]
+
+# Our own small library lives in src/bootcamp. These lines tell uv how to
+# install it, so any script in the repo can write `from bootcamp.osc import OscSender`.
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bootcamp"]
+
+[tool.pytest.ini_options]
+# `uv run pytest` on its own runs the repo-health tests in tests/.
+# Check one module's exercises with e.g. `uv run pytest 01_Python`.
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+# Folders whose .py files tests can import directly.
+pythonpath = [
+    "tools",
+    "01_Python/demo",
+    "01_Python/exercises",
+    "02_Claude/exercises",
+    "03_Input_OpenCV/demo",
+    "03_Input_OpenCV/exercises",
+]
+
+[tool.ruff]
+line-length = 100
+# Some files also run inside Rhino 8, which uses Python 3.9.
+target-version = "py39"
+
+[tool.ruff.lint]
+# A small set of rules that point at real mistakes (undefined names, unused imports,
+# syntax problems), so VS Code's squiggles always mean something.
+select = ["E4", "E7", "E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+# TouchDesigner and Grasshopper scripts use names (op, me, inputs...) that only
+# exist inside those programs, so "undefined name" warnings are expected there.
+"04_Interaction_TouchDesigner/**/*.py" = ["F821"]
+"**/gh_*.py" = ["F821"]
+# Exercise worksheets import what the solution will need, before it is written.
+"**/exercises/*.py" = ["F401"]

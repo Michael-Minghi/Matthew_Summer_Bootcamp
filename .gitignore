@@ -1,0 +1,46 @@
+# .gitignore - files and folders Git should never track.
+# Each line is a pattern. A trailing / means "a folder with this name".
+# Comments must sit on their own line: text after a pattern counts as part of it.
+
+# --- Python -----------------------------------------------------------------
+# The virtual environment is rebuilt by `uv sync`, so it is never committed.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# --- Downloads and recordings (too big for Git) ------------------------------
+# MediaPipe model files, downloaded automatically on first run
+models/
+# Webcam snapshots and videos you make while testing
+recordings/
+# Files that scripts generate (drawings, JSON exports) - run the script to rebuild them
+output/
+
+# --- TouchDesigner -----------------------------------------------------------
+# Automatic backups, crash files and toeexpand output
+Backup/
+*CrashAutoSave*
+*.toe.dir/
+*.toc
+
+# --- Rhino / Grasshopper -----------------------------------------------------
+*.3dmbak
+*.rhl
+*.ghbak
+
+# --- Claude Code: personal, per-machine files --------------------------------
+CLAUDE.local.md
+.claude/settings.local.json
+
+# --- Secrets: never commit passwords or keys ---------------------------------
+.env
+
+# --- Operating system clutter ------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,40 @@
+#!/bin/sh
+# pre-commit: Git runs this just before every commit.
+#
+# It redraws the repository map in README.md from exactly the files you are committing,
+# and adds README.md to the commit if the map changed. So the map is never out of date.
+#
+# Switch it on once per clone (a setup step in README.md):
+#     git config core.hooksPath .githooks
+#
+# It never blocks a commit: if anything goes wrong it prints a warning and lets the
+# commit through. (One thing to know: if you had unstaged edits in README.md itself and
+# the map changes, those edits are included in the commit too.)
+
+refresh_map() {
+    # The map script only needs plain Python, so any Python will do: uv's first, then python3.
+    if command -v uv >/dev/null 2>&1 &&
+        uv run --no-project --quiet python tools/update_structure.py --staged >/dev/null; then
+        return 0
+    fi
+    if command -v python3 >/dev/null 2>&1 &&
+        python3 tools/update_structure.py --staged >/dev/null 2>&1; then
+        return 0
+    fi
+    return 1
+}
+
+before=$(git hash-object README.md 2>/dev/null)
+
+if ! refresh_map; then
+    echo "pre-commit: couldn't refresh the repository map in README.md. Committing anyway." >&2
+    echo "            Fix it later with: uv run python tools/update_structure.py" >&2
+    exit 0
+fi
+
+after=$(git hash-object README.md 2>/dev/null)
+if [ "$before" != "$after" ]; then
+    git add README.md
+    echo "pre-commit: updated the repository map in README.md (it's part of this commit)."
+fi
+exit 0

@@ -1,0 +1,11 @@
+{
+  // VS Code offers to install these when you open the repo ("Install All").
+  // Extensions panel: Ctrl+Shift+X. Type @recommended to see this list.
+  "recommendations": [
+    "ms-python.python",                      // Python: run, debug, test explorer, environments
+    "charliermarsh.ruff",                    // Ruff: tidies Python code and flags mistakes
+    "anthropic.claude-code",                 // Claude Code: your AI pair-programmer (02_Claude)
+    "GitHub.vscode-pull-request-github",     // see and review pull requests inside VS Code
+    "bierner.markdown-mermaid"               // diagrams in the Markdown preview (Ctrl+Shift+V)
+  ]
+}

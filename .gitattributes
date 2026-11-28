@@ -1,0 +1,26 @@
+# .gitattributes - how Git should treat certain files.
+
+# Store text files with Unix line endings in the repository; Git converts them
+# for your computer when you check them out. This avoids noisy "every line
+# changed" diffs between Windows and Mac.
+* text=auto
+
+# Shell scripts (the Git hook) must keep Unix line endings even on Windows,
+# or Git for Windows can't run them.
+.githooks/*  text eol=lf
+*.sh         text eol=lf
+
+# Binary files: never try to merge or convert these.
+*.toe   binary
+*.tox   binary
+*.3dm   binary
+*.gh    binary
+*.task  binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.mp4   binary
+*.mov   binary
+*.wav   binary
+*.pdf   binary

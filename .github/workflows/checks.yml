@@ -1,0 +1,23 @@
+# GitHub runs this automatically on every pull request (and on pushes to main).
+# You'll see it at the bottom of each pull request as a green tick or a red cross.
+# Click "Details" to read what failed - each step says how to fix it.
+
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  repo-health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Is the repository map in README.md up to date?
+        run: python3 tools/update_structure.py --check
+
+      - name: Does every Python file at least parse?
+        run: python3 -m compileall -q -x '(^|/)\.venv/' .
