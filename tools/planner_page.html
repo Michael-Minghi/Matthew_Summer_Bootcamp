@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planner · Matthew's Summer Bootcamp</title>
+<link rel="icon" href="data:,">
+<!--
+  The bootcamp planner. tools/planner.py serves this page on http://127.0.0.1:8765 and
+  answers its two requests: GET /api/plan (the plan, with progress) and POST /api/status
+  (tick a task). Every tick is saved straight into planner/plan.json, and the week pages,
+  tables and figures are redrawn. Nothing leaves your computer.
+  Style: the paper-and-ink skin of the bootcamp's figures (docs/figures/README.md).
+-->
+<style>
+:root {
+  --paper: #f5f5f5; --paper-2: #ececec; --white: #ffffff; --ink: #2d3142; --muted: #4f5d75; --soft: #5a6580;
+  --rule: rgba(45,49,66,.12); --rule-2: rgba(45,49,66,.22); --accent: #bf4520; --accent-tint: rgba(191,69,32,.08);
+  --fill: rgba(79,93,117,.55); --track: rgba(79,93,117,.14);
+  --sans: 'Geist', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --mono: 'Geist Mono', ui-monospace, Consolas, Menlo, monospace;
+  --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.55 var(--sans); color: var(--ink); background: var(--paper); }
+a { color: var(--ink); text-underline-offset: 2px; text-decoration-color: var(--rule-2); }
+a:hover { text-decoration-color: var(--ink); }
+code, .path { font: 12.5px var(--mono); background: var(--paper-2); padding: 1px 5px; border-radius: 3px; }
+.layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); min-height: 100vh; }
+nav { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 28px 14px; border-right: 1px solid var(--rule); }
+.brand { font: 500 10px var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 0 10px 4px; }
+.brand-title { font: 30px/1.1 var(--serif); margin: 0 10px 22px; }
+.wk { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: none; cursor: pointer;
+  padding: 8px 10px; margin-bottom: 2px; border-radius: 6px; border: 1px solid transparent; }
+.wk:hover { background: var(--white); border-color: var(--rule); }
+.wk[aria-current="true"] { background: var(--white); border-color: var(--rule-2); }
+.wk b { display: block; font-weight: 600; font-size: 14px; }
+.wk small { display: block; font: 11px var(--mono); color: var(--soft); }
+.wk .now { margin-left: 6px; font: 500 9px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  border: 1px solid var(--accent); border-radius: 3px; padding: 0 4px; vertical-align: 2px; }
+.thin { height: 4px; border-radius: 2px; background: var(--track); margin-top: 6px; overflow: hidden; }
+.thin i { display: block; height: 100%; background: var(--fill); border-radius: 2px; }
+.meta-note { margin: 22px 10px 0; font: 11px/1.5 var(--mono); color: var(--soft); }
+main { padding: 0 48px 96px; max-width: 1060px; }
+.toolbar { position: sticky; top: 0; z-index: 2; background: var(--paper); padding: 16px 0 12px; border-bottom: 1px solid var(--rule);
+  display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--rule-2); border-radius: 6px; overflow: hidden; background: var(--white); }
+.seg button { font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); background: none;
+  border: 0; padding: 6px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+select, input[type=search] { font: 13px var(--sans); padding: 5px 8px; border: 1px solid var(--rule-2); border-radius: 6px; background: var(--white); color: var(--ink); }
+.eyebrow { font: 500 10px var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 32px 0 6px; }
+h2 { font: 400 42px/1.1 var(--serif); letter-spacing: -.01em; margin: 0 0 18px; }
+h3 { font: 500 10px var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--soft); margin: 28px 0 10px; }
+.callout { background: var(--white); border: 1px solid var(--rule); border-radius: 6px; padding: 12px 16px; margin: 0 0 12px; }
+.callout.goal { border-left: 3px solid var(--ink); }
+.callout.notes { border-left: 3px solid var(--accent); }
+.callout ul { margin: 6px 0 0; padding-left: 20px; }
+.meters { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 0 0 12px; }
+.meter { background: var(--white); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 14px; }
+.meter .label { font: 500 10px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--soft); }
+.meter .figure { font: 600 20px var(--sans); }
+.meter .figure small { font: 12px var(--mono); color: var(--soft); font-weight: 400; margin-left: 4px; }
+.bar { height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; margin-top: 6px; }
+.bar i { display: block; height: 100%; background: var(--fill); border-radius: 4px; }
+.bar.over i { background: var(--accent); }
+.routines { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.chip { font: 500 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--rule-2); border-radius: 3px;
+  padding: 1px 6px; color: var(--muted); background: var(--white); white-space: nowrap; }
+.prio-must { border-color: var(--ink); color: var(--ink); }
+.prio-could { border-style: dashed; }
+.cards { display: grid; gap: 10px; }
+.task { background: var(--white); border: 1px solid var(--rule); border-radius: 6px; padding: 12px 16px; transition: border-color .3s; }
+.task.done { opacity: .6; }
+.task.focal { border-color: var(--accent); background: linear-gradient(var(--accent-tint), var(--accent-tint)), var(--white); }
+.task.flash { border-color: var(--accent); }
+.task-head { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
+.tid { font: 600 12px var(--mono); color: var(--muted); border: 1px solid var(--rule-2); border-radius: 3px; padding: 0 5px; }
+.task-title { font: 600 15px/1.35 var(--sans); }
+.task.dropped .task-title { text-decoration: line-through; }
+.task-text { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; font-size: 13px; color: var(--muted); align-items: center; }
+.field b { font: 500 10px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin-right: 4px; }
+a.dep { font: 600 12px var(--mono); cursor: pointer; }
+.state button { padding: 5px 9px; }
+.state button[data-s="done"][aria-pressed="true"] { background: var(--ink); }
+.state button[data-s="doing"][aria-pressed="true"] { background: var(--muted); }
+figure { margin: 12px 0 20px; }
+figure img { max-width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--rule); }
+table { border-collapse: collapse; width: 100%; background: var(--white); border: 1px solid var(--rule); border-radius: 6px; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 500 10px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+td.num { font: 13px var(--mono); white-space: nowrap; }
+.empty { color: var(--soft); font-style: italic; }
+.toast { position: fixed; right: 24px; bottom: 24px; background: var(--ink); color: var(--paper); font: 12px var(--mono);
+  padding: 8px 12px; border-radius: 6px; opacity: 0; transition: opacity .25s; pointer-events: none; }
+.toast.show { opacity: 1; }
+.banner { background: var(--accent-tint); border: 1px solid var(--accent); color: var(--ink); border-radius: 6px; padding: 10px 14px; margin-top: 16px; }
+@media (max-width: 820px) { .layout { grid-template-columns: 1fr; } nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--rule); } main { padding: 0 18px 64px; } }
+</style>
+</head>
+<body>
+<div class="layout">
+  <nav aria-label="Weeks">
+    <p class="brand">Matthew's Summer Bootcamp</p>
+    <p class="brand-title">Planner</p>
+    <div id="weeklist"></div>
+    <p class="meta-note">Ticks are saved to <b>planner/plan.json</b>. Commit it with your work in VS Code.<br><br>
+      Stop the planner with Ctrl+C in its terminal.</p>
+  </nav>
+  <main>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="View">
+        <button data-view="week">This week</button><button data-view="weeks">All weeks</button><button data-view="tasks">Tasks</button>
+      </div>
+      <span id="filters" hidden>
+        <select id="f-track" aria-label="Track"><option value="">All tracks</option></select>
+        <select id="f-status" aria-label="Status"><option value="">Any status</option><option value="open">To do</option>
+          <option value="doing">Doing</option><option value="done">Done</option><option value="dropped">Dropped</option></select>
+        <input id="f-text" type="search" placeholder="Search tasks" aria-label="Search tasks">
+      </span>
+    </div>
+    <div id="banner"></div>
+    <div id="view"></div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+const S = { data: null, view: "week", week: null };
+const $ = (sel) => document.querySelector(sel);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const num = (n) => (Math.round(n * 100) / 100).toString();
+const STATE = [["open", "To do"], ["doing", "Doing"], ["done", "Done"]];
+
+async function load() {
+  try {
+    const r = await fetch("/api/plan", { cache: "no-store" });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || r.statusText);
+    take(data);
+  } catch (e) {
+    $("#banner").innerHTML = '<div class="banner">Can\'t reach the planner: ' + esc(e.message) +
+      '. Is it still running in the terminal? Start it with <code>uv run python tools/planner.py</code>.</div>';
+  }
+}
+
+function take(data) {
+  S.data = data;
+  if (S.week === null) S.week = data.current ?? data.weeks[0].week;
+  $("#banner").innerHTML = data.errors.length ? '<div class="banner"><b>The plan has errors</b><ul>' +
+    data.errors.map((e) => "<li>" + esc(e) + "</li>").join("") + "</ul></div>" : "";
+  const tracks = $("#f-track");
+  if (tracks.options.length === 1) data.plan.tracks.forEach((t) => tracks.add(new Option(t.id + " · " + t.title, t.id)));
+  render();
+}
+
+async function setStatus(id, status) {
+  try {
+    const r = await fetch("/api/status", { method: "POST", headers: { "Content-Type": "application/json", "X-Planner": "1" },
+      body: JSON.stringify({ id, status }) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || r.statusText);
+    take(data);
+    toast(id + " → " + (status === "open" ? "to do" : status) + " · saved to plan.json");
+  } catch (e) { toast("Not saved: " + e.message); }
+}
+
+function toast(text) {
+  const t = $("#toast"); t.textContent = text; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+const weekOf = (n) => S.data.weeks.find((w) => w.week === n);
+const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
+const vscode = (rel) => "vscode://file/" + encodeURI(S.data.root.replace(/\/$/, "") + "/" + rel);
+
+function renderNav() {
+  $("#weeklist").innerHTML = S.data.weeks.map((w) =>
+    '<button class="wk" data-week="' + w.week + '" aria-current="' + (S.view === "week" && S.week === w.week) + '">' +
+    "<b>W" + w.week + " · " + esc(w.title) + (w.week === S.data.current ? '<span class="now">now</span>' : "") + "</b>" +
+    "<small>" + esc(w.short) + " · " + w.core_done + "/" + w.core_total + " core</small>" +
+    '<div class="thin" title="' + w.core_done + " of " + w.core_total + ' core tasks done"><i style="width:' + pct(w.core_done, w.core_total) + '%"></i></div></button>'
+  ).join("");
+}
+
+function card(t) {
+  const plan = S.data.plan;
+  const needs = (t.needs || []).map((n) => '<a class="dep" data-goto="' + n + '">' + n + "</a>").join(" ");
+  const state = '<span class="seg state" role="group" aria-label="Status of ' + t.id + '">' + STATE.map(([s, label]) =>
+    '<button data-id="' + t.id + '" data-s="' + s + '" aria-pressed="' + (t.status === s) + '">' + label + "</button>").join("") + "</span>";
+  const link = t.link ? '<span class="field"><b>Material</b><a href="' + vscode(t.link) + '" title="Open in VS Code">' +
+    '<span class="path">' + esc(t.link) + "</span></a></span>" : "";
+  return '<article class="task ' + t.status + (t.focal ? " focal" : "") + '" id="task-' + t.id + '">' +
+    '<div class="task-head"><span class="tid">' + t.id + '</span><span class="task-title">' + esc(t.title) + "</span>" + state + "</div>" +
+    '<p class="task-text">' + esc(t.text) + "</p>" +
+    '<div class="meta"><span class="field"><b>Est.</b>' + num(t.effort) + " S</span>" +
+    '<span class="chip prio-' + t.priority + '">' + t.priority + "</span>" +
+    (needs ? '<span class="field"><b>Needs</b>' + needs + "</span>" : "") +
+    '<span class="field"><b>Output</b>' + esc(t.output) + "</span>" + link +
+    (t.done_on ? '<span class="field"><b>Done</b>' + esc(t.done_on) + "</span>" : "") + "</div></article>";
+}
+
+function renderWeek() {
+  const w = weekOf(S.week);
+  const plan = S.data.plan;
+  const phase = plan.phases.find((p) => p.id === w.phase);
+  const tasks = plan.tasks.filter((t) => t.week === w.week);
+  const over = w.load > w.capacity;
+  const notes = S.data.notes.filter((n) => tasks.some((t) => n.startsWith(t.id + " ")) || n.startsWith("week " + w.week + " "));
+  return '<p class="eyebrow">Week ' + w.week + " · " + esc(w.dates) + " · Phase " + w.phase + ": " + esc(phase.title) + "</p>" +
+    "<h2>" + esc(w.title) + "</h2>" +
+    '<div class="callout goal"><b>Goal.</b> ' + esc(w.goal) + ' <a href="' + vscode(w.folder + "/README.md") + '">Open the week page</a></div>' +
+    '<div class="meters">' +
+      '<div class="meter"><div class="label">Core tasks done</div><div class="figure">' + w.core_done + "<small>of " + w.core_total + "</small></div>" +
+      '<div class="bar" role="img" aria-label="' + w.core_done + " of " + w.core_total + ' core tasks done"><i style="width:' + pct(w.core_done, w.core_total) + '%"></i></div></div>' +
+      '<div class="meter"><div class="label">Sessions planned</div><div class="figure">' + num(w.load) + "<small>of " + w.capacity + " (≈3 h each)</small></div>" +
+      '<div class="bar' + (over ? " over" : "") + '" role="img" aria-label="' + num(w.load) + " of " + w.capacity + ' sessions planned"><i style="width:' + Math.min(100, pct(w.load, w.capacity)) + '%"></i></div></div>' +
+    "</div>" +
+    "<h3>Routines</h3><div class=\"routines\">" + (plan.routines || []).map((r) =>
+      '<span class="chip" title="' + esc(r.what) + '">' + esc(r.title) + " · " + esc(r.who) + "</span>").join("") + "</div>" +
+    (notes.length ? '<div class="callout notes"><b>Plan check</b><ul>' + notes.map((n) => "<li>" + esc(n) + "</li>").join("") + "</ul></div>" : "") +
+    "<h3>Tasks · " + tasks.length + '</h3><div class="cards">' + (tasks.map(card).join("") || '<p class="empty">No tasks this week.</p>') + "</div>";
+}
+
+function renderWeeks() {
+  const rows = S.data.weeks.map((w) =>
+    "<tr><td class=\"num\">W" + w.week + (w.week === S.data.current ? ' <span class="chip" style="color:var(--accent);border-color:var(--accent)">now</span>' : "") +
+    '</td><td><a data-week="' + w.week + '" href="#">' + esc(w.title) + "</a></td><td class=\"num\">" + esc(w.short) +
+    '</td><td class="num">' + num(w.load) + " / " + w.capacity + ' S</td><td class="num">' + w.core_done + " / " + w.core_total + "</td></tr>").join("");
+  return '<p class="eyebrow">The whole plan</p><h2>All weeks</h2>' +
+    '<figure><img src="/figures/timeline.svg?' + Date.now() + '" alt="The weeks as a Gantt chart, filled by the share of core tasks done"></figure>' +
+    '<figure><img src="/figures/tracks.svg?' + Date.now() + '" alt="Every task as a dot, by track and week"></figure>' +
+    "<table><thead><tr><th>Week</th><th>Focus</th><th>Dates</th><th>Load</th><th>Core done</th></tr></thead><tbody>" + rows + "</tbody></table>";
+}
+
+function renderTasks() {
+  const track = $("#f-track").value, status = $("#f-status").value, q = $("#f-text").value.trim().toLowerCase();
+  const tasks = S.data.plan.tasks.filter((t) => (!track || t.track === track) && (!status || t.status === status) &&
+    (!q || (t.id + " " + t.title + " " + t.text).toLowerCase().includes(q)));
+  let html = '<p class="eyebrow">' + tasks.length + " of " + S.data.plan.tasks.length + " tasks</p><h2>Tasks</h2>";
+  S.data.weeks.forEach((w) => {
+    const mine = tasks.filter((t) => t.week === w.week);
+    if (mine.length) html += "<h3>Week " + w.week + " · " + esc(w.title) + '</h3><div class="cards">' + mine.map(card).join("") + "</div>";
+  });
+  return html;
+}
+
+function render() {
+  document.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === S.view)));
+  $("#filters").hidden = S.view !== "tasks";
+  renderNav();
+  $("#view").innerHTML = S.view === "week" ? renderWeek() : S.view === "weeks" ? renderWeeks() : renderTasks();
+}
+
+document.addEventListener("click", (e) => {
+  const v = e.target.closest("[data-view]");
+  if (v) { S.view = v.dataset.view; if (S.view === "week" && S.data.current !== null) S.week = S.week ?? S.data.current; render(); return; }
+  const wk = e.target.closest("[data-week]");
+  if (wk) { e.preventDefault(); S.view = "week"; S.week = Number(wk.dataset.week); render(); window.scrollTo(0, 0); return; }
+  const st = e.target.closest("button[data-s]");
+  if (st) { if (st.getAttribute("aria-pressed") !== "true") setStatus(st.dataset.id, st.dataset.s); return; }
+  const dep = e.target.closest("[data-goto]");
+  if (dep) {
+    const t = S.data.plan.tasks.find((x) => x.id === dep.dataset.goto);
+    if (!t) return;
+    S.view = "week"; S.week = t.week; render();
+    const el = document.getElementById("task-" + t.id);
+    if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1400); }
+  }
+});
+["#f-track", "#f-status", "#f-text"].forEach((id) => $(id).addEventListener("input", () => render()));
+window.addEventListener("focus", load);  // pick up edits made in VS Code meanwhile
+load();
+</script>
+</body>
+</html>

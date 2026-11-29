@@ -7,7 +7,7 @@ Run this whenever you add, move, rename or delete files:
     uv run python tools/update_structure.py --print   # show the map without changing anything
 
 You rarely need to run it by hand: once the Git hook is switched on
-(`git config core.hooksPath .githooks`, a setup step in README.md), it runs before
+(`git config core.hooksPath .githooks`, docs/setup.md, step 6), it runs before
 every commit with --staged, so the map always matches exactly what you commit.
 
 It only uses Python's standard library, so plain `python tools/update_structure.py` works too.
@@ -44,7 +44,7 @@ SKIP_FILES = {".DS_Store", "Thumbs.db", "desktop.ini"}
 # Descriptions for top-level items that have no README.md of their own.
 NOTES: Dict[str, str] = {
     ".claude": "Claude Code skills (slash commands) for this bootcamp",
-    ".githooks": "Git hook that refreshes this map on every commit",
+    ".githooks": "Git hooks: redraw generated parts on commit, stop pushes to main",
     ".github": "pull-request template and automatic checks",
     ".vscode": "VS Code settings and recommended extensions",
     "src": "our own small Python library, imported as `bootcamp`",
@@ -221,7 +221,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         if updated != normalised:
             print("The repository map in README.md is out of date.\n"
                   "Fix: run `uv run python tools/update_structure.py`, then commit README.md.\n"
-                  "(With the Git hook switched on - README setup step 6 - every commit does this for you.)")
+                  "(With the Git hooks switched on - docs/setup.md, step 6 - every commit does this for you.)")
             return 1
         print("Repository map is up to date.")
         return 0
@@ -236,4 +236,7 @@ def main(argv: Optional[List[str]] = None) -> int:
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):  # UTF-8 with \n line endings, even through a Windows pipe
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace", newline="\n")
     sys.exit(main())

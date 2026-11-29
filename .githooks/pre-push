@@ -1,0 +1,42 @@
+#!/bin/sh
+# pre-push: Git runs this just before every push.
+#
+# It refuses to push to main, so that every change reaches main through a pull request
+# that Michael reviews. A private repository on GitHub's free plan can't enforce this
+# itself, so this hook does it on Matthew's laptop.
+#
+# Switched on with the other hook (setup step 6):  git config core.hooksPath .githooks
+# Michael's own copy may push to main:             git config bootcamp.allowMainPush true
+
+if [ "$(git config --bool --get bootcamp.allowMainPush)" = "true" ]; then
+    exit 0
+fi
+
+zero=0000000000000000000000000000000000000000
+while read -r local_ref local_sha remote_ref remote_sha; do
+    case "$remote_ref" in
+        refs/heads/main|refs/heads/master)
+            # Pushing a deletion, or the very first push of main to a new repository: allow it.
+            if [ "$local_sha" = "$zero" ] || [ "$remote_sha" = "$zero" ]; then
+                continue
+            fi
+            branch=${remote_ref#refs/heads/}
+            cat >&2 <<EOF
+
+pre-push: $branch is protected. Changes reach $branch through a pull request.
+
+Move your commits onto this week's branch (they come along), push that, and open
+a pull request:
+
+    git switch -c week-NN            # e.g. week-05
+    git push -u origin week-NN
+    git branch -f $branch origin/$branch    # put your local $branch back where GitHub's is
+
+Then open the pull request on GitHub, or with: gh pr create --fill
+
+EOF
+            exit 1
+            ;;
+    esac
+done
+exit 0

@@ -1,0 +1,117 @@
+<svg viewBox="0 0 800 738" width="800" height="738" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="timeline-title timeline-desc">
+<title id="timeline-title">The bootcamp, week by week</title>
+<desc id="timeline-desc">Gantt chart of the 11 weeks from 30 Nov – 6 Dec to 8–14 Feb, grouped into the phases Foundations, Holidays, Interaction, Capstone. Each bar is one week, filled by the share of its must tasks that are done; the figure on the right counts them.</desc>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+<marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.1)"/></pattern>
+</defs>
+<rect width="100%" height="100%" rx="10" fill="#f5f5f5"/>
+<rect width="100%" height="100%" rx="10" fill="url(#dots)" opacity="0.55"/>
+
+<rect x="16" y="76" width="768" height="136" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<rect x="16" y="228" width="768" height="96" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<rect x="16" y="340" width="768" height="176" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<rect x="16" y="532" width="768" height="96" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<line x1="291.27" y1="64" x2="291.27" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="334.55" y1="64" x2="334.55" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="377.82" y1="64" x2="377.82" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="421.09" y1="64" x2="421.09" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="464.36" y1="64" x2="464.36" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="507.64" y1="64" x2="507.64" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="550.91" y1="64" x2="550.91" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="594.18" y1="64" x2="594.18" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="637.45" y1="64" x2="637.45" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="680.73" y1="64" x2="680.73" y2="628" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="248" y1="64" x2="724" y2="64" stroke="rgba(45,49,66,0.2)" stroke-width="0.8"/>
+<line x1="248" y1="24" x2="248" y2="628" stroke="rgba(45,49,66,0.2)" stroke-width="0.8"/>
+<text x="776" y="56" fill="#4f5d75" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="end" letter-spacing="0.14em">CORE</text>
+<text x="269.64" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Nov</text>
+<text x="377.82" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Dec 2026</text>
+<line x1="291.27" y1="24" x2="291.27" y2="62" stroke="rgba(45,49,66,0.12)" stroke-width="0.8"/>
+<text x="550.91" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Jan 2027</text>
+<line x1="464.36" y1="24" x2="464.36" y2="62" stroke="rgba(45,49,66,0.12)" stroke-width="0.8"/>
+<text x="680.73" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Feb 2027</text>
+<line x1="637.45" y1="24" x2="637.45" y2="62" stroke="rgba(45,49,66,0.12)" stroke-width="0.8"/>
+<text x="269.64" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">30</text>
+<text x="312.91" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">7</text>
+<text x="356.18" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">14</text>
+<text x="399.45" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">21</text>
+<text x="442.73" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">28</text>
+<text x="486" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">4</text>
+<text x="529.27" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">11</text>
+<text x="572.55" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">18</text>
+<text x="615.82" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">25</text>
+<text x="659.09" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">1</text>
+<text x="702.36" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">8</text>
+<text x="24" y="89" fill="#5a6580" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.14em">A · FOUNDATIONS</text>
+<text x="24" y="112" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W0</text>
+<text x="60" y="112" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Setup</text>
+<text x="776" y="112" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/2</text>
+<text x="24" y="152" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W1</text>
+<text x="60" y="152" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Foundations</text>
+<text x="776" y="152" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/9</text>
+<text x="24" y="192" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W2</text>
+<text x="60" y="192" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Python and design</text>
+<text x="776" y="192" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/5</text>
+<text x="24" y="241" fill="#5a6580" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.14em">B · HOLIDAYS</text>
+<text x="24" y="264" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W3</text>
+<text x="60" y="264" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Holiday: reading</text>
+<text x="776" y="264" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/3</text>
+<text x="24" y="304" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W4</text>
+<text x="60" y="304" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Holiday: TouchDesigner</text>
+<text x="776" y="304" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/3</text>
+<text x="24" y="353" fill="#5a6580" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.14em">C · INTERACTION</text>
+<text x="24" y="376" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W5</text>
+<text x="60" y="376" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Computer vision</text>
+<text x="776" y="376" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/5</text>
+<text x="24" y="416" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W6</text>
+<text x="60" y="416" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Camera to TouchDesigner</text>
+<text x="776" y="416" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/5</text>
+<text x="24" y="456" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W7</text>
+<text x="60" y="456" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Arduino and sound</text>
+<text x="776" y="456" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/6</text>
+<text x="24" y="496" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W8</text>
+<text x="60" y="496" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">The full chain</text>
+<text x="776" y="496" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/5</text>
+<text x="24" y="545" fill="#5a6580" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.14em">D · CAPSTONE</text>
+<text x="24" y="568" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W9</text>
+<text x="60" y="568" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Capstone: build</text>
+<text x="776" y="568" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/3</text>
+<text x="24" y="608" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">W10</text>
+<text x="60" y="608" fill="#bf4520" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Capstone: crit</text>
+<text x="776" y="608" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/3</text>
+<rect x="250" y="96" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 0: Setup, 0 of 2 core tasks done</title><rect x="250" y="96" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="293.27" y="136" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 1: Foundations, 0 of 9 core tasks done</title><rect x="293.27" y="136" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="336.55" y="176" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 2: Python and design, 0 of 5 core tasks done</title><rect x="336.55" y="176" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="379.82" y="248" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 3: Holiday: reading, 0 of 3 core tasks done</title><rect x="379.82" y="248" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="423.09" y="288" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 4: Holiday: TouchDesigner, 0 of 3 core tasks done</title><rect x="423.09" y="288" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="466.36" y="360" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 5: Computer vision, 0 of 5 core tasks done</title><rect x="466.36" y="360" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="509.64" y="400" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 6: Camera to TouchDesigner, 0 of 5 core tasks done</title><rect x="509.64" y="400" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="552.91" y="440" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 7: Arduino and sound, 0 of 6 core tasks done</title><rect x="552.91" y="440" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="596.18" y="480" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 8: The full chain, 0 of 5 core tasks done</title><rect x="596.18" y="480" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="639.45" y="552" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 9: Capstone: build, 0 of 3 core tasks done</title><rect x="639.45" y="552" width="39.27" height="24" rx="4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/></g>
+<rect x="682.73" y="592" width="39.27" height="24" rx="4" fill="#f5f5f5"/>
+<g><title>Week 10: Capstone: crit, 0 of 3 core tasks done</title><rect x="682.73" y="592" width="39.27" height="24" rx="4" fill="rgba(191,69,32,0.1)" stroke="#bf4520" stroke-width="1"/></g>
+<line x1="24" y1="652" x2="776" y2="652" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<text x="24" y="668" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.18em">LEGEND</text>
+<rect x="24" y="683" width="16" height="10" rx="3" fill="rgba(191,69,32,0.1)" stroke="#bf4520" stroke-width="1"/>
+<text x="48" y="691" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">The week of the crit</text>
+<rect x="180" y="683" width="16" height="10" rx="3" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/>
+<text x="204" y="691" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">A week, to do</text>
+<rect x="298.2" y="683" width="16" height="10" rx="3" fill="rgba(79,93,117,0.55)" stroke="#4f5d75" stroke-width="1"/>
+<text x="322.2" y="691" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">Share of core tasks done</text>
+<rect x="475.8" y="683" width="16" height="10" rx="3" fill="rgba(45,49,66,0.05)" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+<text x="499.8" y="691" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">Done</text>
+<text x="24" y="714" fill="#4f5d75" font-size="13" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-style="italic">One bar per week; its fill is the share of must tasks ticked off. Drawn from planner/plan.json.</text>
+</svg>

@@ -11,7 +11,12 @@
   },
   "python.testing.pytestEnabled": true,
   "python.testing.unittestEnabled": false,
-  "python.testing.pytestArgs": ["tests", "01_Python", "02_Claude", "03_Input_OpenCV"],
+  "python.testing.pytestArgs": ["tests", "modules/01_Python", "modules/02_Claude", "modules/03_Input_OpenCV"],
+
+  // planner/plan.json is checked against its schema as you type: wrong values get a squiggle.
+  "json.schemas": [
+    { "fileMatch": ["/planner/plan.json"], "url": "./planner/plan.schema.json" }
+  ],
 
   // Arduino sketches (.ino) are C++: this gives them colours in VS Code.
   // (Upload them with the Arduino IDE.)

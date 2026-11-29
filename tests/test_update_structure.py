@@ -36,7 +36,7 @@ def test_skipped_paths():
     assert us.is_skipped(".venv/lib/x.py")
     assert us.is_skipped("04/Backup/project.1.toe")
     assert us.is_skipped("a/.DS_Store")
-    assert not us.is_skipped("01_Python/demo/auditorium.py")
+    assert not us.is_skipped("modules/01_Python/demo/auditorium.py")
 
 
 def test_replace_block():
@@ -50,6 +50,6 @@ def test_readme_map_is_up_to_date():
     """The map must match the files Git knows about (new files you haven't added yet don't count).
 
     If this fails: run `uv run python tools/update_structure.py` and commit README.md.
-    With the Git hook switched on (README setup step 6), every commit does this for you.
+    With the Git hooks switched on (docs/setup.md, step 6), every commit does this for you.
     """
     assert us.main(["--check", "--staged"]) == 0

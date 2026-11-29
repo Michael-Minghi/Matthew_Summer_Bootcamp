@@ -1,6 +1,7 @@
 # GitHub runs this automatically on every pull request (and on pushes to main).
 # You'll see it at the bottom of each pull request as a green tick or a red cross.
-# Click "Details" to read what failed - each step says how to fix it.
+# Click "Details" to read what failed: each step says how to fix it.
+# Everything here needs plain Python only, so it runs in a few seconds.
 
 name: checks
 
@@ -15,6 +16,12 @@ jobs:
     steps:
       - name: Get the code
         uses: actions/checkout@v7
+
+      - name: Is the plan valid, and is everything drawn from it current?
+        run: python3 tools/planner.py check
+
+      - name: Are the docs' figures current?
+        run: python3 tools/draw_figures.py --check
 
       - name: Is the repository map in README.md up to date?
         run: python3 tools/update_structure.py --check

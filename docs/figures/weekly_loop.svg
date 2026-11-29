@@ -1,0 +1,63 @@
+<svg viewBox="0 0 800 422" width="800" height="422" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="weekly-loop-title weekly-loop-desc">
+<title id="weekly-loop-title">A week, in six steps</title>
+<desc id="weekly-loop-desc">A loop of six steps: 1 Monday review (pull, branch, /today); 2 sessions, about five, each ending in a commit, a tick and a logbook line; 3 the Friday pull request, the focal step; 4 the checks on GitHub; 5 Michael&#x27;s review; 6 the merge into main, after which the next Monday begins with a pull.</desc>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+<marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.1)"/></pattern>
+</defs>
+<rect width="100%" height="100%" rx="10" fill="#f5f5f5"/>
+<rect width="100%" height="100%" rx="10" fill="url(#dots)" opacity="0.55"/>
+<text x="32" y="40" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.18em">MATTHEW'S SUMMER BOOTCAMP · THE RHYTHM</text>
+<text x="32" y="66" fill="#2d3142" font-size="22" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif">A week, in six steps</text>
+<rect x="48" y="104" width="184" height="64" rx="6" fill="#f5f5f5"/>
+<rect x="48" y="104" width="184" height="64" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<rect x="56" y="110" width="16" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8"/><text x="64" y="118.5" fill="#4f5d75" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">1</text>
+<text x="140" y="142.5" fill="#2d3142" font-size="12" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Monday review</text>
+<text x="140" y="156.5" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">pull · branch · /today</text>
+<rect x="308" y="104" width="184" height="64" rx="6" fill="#f5f5f5"/>
+<rect x="308" y="104" width="184" height="64" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<rect x="316" y="110" width="16" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8"/><text x="324" y="118.5" fill="#4f5d75" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">2</text>
+<text x="400" y="142.5" fill="#2d3142" font-size="12" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Sessions</text>
+<text x="400" y="156.5" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">commit · tick · log</text>
+<rect x="568" y="104" width="184" height="64" rx="6" fill="#f5f5f5"/>
+<rect x="568" y="104" width="184" height="64" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.2"/>
+<rect x="576" y="110" width="16" height="12" rx="2" fill="none" stroke="#bf4520" stroke-width="0.8"/><text x="584" y="118.5" fill="#bf4520" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">3</text>
+<text x="660" y="142.5" fill="#bf4520" font-size="12" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Pull request</text>
+<text x="660" y="156.5" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">Friday · logbook · /review</text>
+<rect x="568" y="232" width="184" height="64" rx="6" fill="#f5f5f5"/>
+<rect x="568" y="232" width="184" height="64" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
+<rect x="576" y="238" width="16" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8"/><text x="584" y="246.5" fill="#4f5d75" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">4</text>
+<text x="660" y="270.5" fill="#2d3142" font-size="12" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Checks</text>
+<text x="660" y="284.5" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">map · plan · Python</text>
+<rect x="308" y="232" width="184" height="64" rx="6" fill="#f5f5f5"/>
+<rect x="308" y="232" width="184" height="64" rx="6" fill="#ffffff" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+<rect x="316" y="238" width="16" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8"/><text x="324" y="246.5" fill="#4f5d75" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">5</text>
+<text x="400" y="270.5" fill="#2d3142" font-size="12" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Michael reviews</text>
+<text x="400" y="284.5" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">comments · approve</text>
+<rect x="48" y="232" width="184" height="64" rx="6" fill="#f5f5f5"/>
+<rect x="48" y="232" width="184" height="64" rx="6" fill="#ffffff" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+<rect x="56" y="238" width="16" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8"/><text x="64" y="246.5" fill="#4f5d75" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">6</text>
+<text x="140" y="270.5" fill="#2d3142" font-size="12" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Merge</text>
+<text x="140" y="284.5" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">into main</text>
+<line x1="232" y1="136" x2="308" y2="136" stroke="#4f5d75" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="260" y="114" width="20" height="12" rx="2" fill="#f5f5f5"/><text x="270" y="123" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle" letter-spacing="0.06em">×5</text>
+<line x1="492" y1="136" x2="568" y2="136" stroke="#4f5d75" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="660" y1="168" x2="660" y2="232" stroke="#4f5d75" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="680" y="194" width="32" height="12" rx="2" fill="#f5f5f5"/><text x="696" y="203" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle" letter-spacing="0.06em">PUSH</text>
+<line x1="568" y1="264" x2="492" y2="264" stroke="#4f5d75" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="308" y1="264" x2="232" y2="264" stroke="#4f5d75" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="140" y1="232" x2="140" y2="168" stroke="#4f5d75" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="160" y="194" width="32" height="12" rx="2" fill="#f5f5f5"/><text x="176" y="203" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle" letter-spacing="0.06em">PULL</text>
+<line x1="32" y1="336" x2="768" y2="336" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<text x="32" y="352" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.18em">LEGEND</text>
+<rect x="32" y="366" width="16" height="12" rx="3" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
+<text x="56" y="375" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">The pull request: the week's heartbeat</text>
+<rect x="285.2" y="366" width="16" height="12" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="309.2" y="375" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">Matthew</text>
+<rect x="371" y="366" width="16" height="12" rx="3" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
+<text x="395" y="375" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">GitHub, automatically</text>
+<rect x="532.4" y="366" width="16" height="12" rx="3" fill="#ffffff" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+<text x="556.4" y="375" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">Michael</text>
+<text x="32" y="398" fill="#4f5d75" font-size="13" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-style="italic">Every session ends with a commit; every week ends with a pull request.</text>
+</svg>

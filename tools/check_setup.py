@@ -84,12 +84,6 @@ def check_tools() -> None:
             report("warn", "Git doesn't know your name/email yet",
                    'git config --global user.name "Your Name"  and  '
                    'git config --global user.email "you@example.com"')
-        hooks = run(["git", "config", "--get", "core.hooksPath"])
-        if hooks == ".githooks":
-            report("ok", "Git hook on: the README map refreshes itself on every commit")
-        else:
-            report("warn", "The repo's Git hook isn't switched on yet",
-                   "run once in the repo folder:  git config core.hooksPath .githooks")
     else:
         report("fail", "Git is not installed (or not on PATH)",
                "install Git for Windows from https://git-scm.com/install/windows")
@@ -98,13 +92,46 @@ def check_tools() -> None:
     if uv:
         report("ok", uv)
     else:
-        report("warn", "uv not found on PATH", "see README.md, setup step 3 (install uv)")
+        report("warn", "uv not found on PATH", "see docs/setup.md, step 3 (install uv)")
 
     claude = run(["claude", "--version"])
     if claude:
         report("ok", f"Claude Code CLI {claude}")
     else:
         report("info", "Claude Code CLI not found - fine if you only use the VS Code extension")
+
+
+def check_git_and_github() -> None:
+    """Is this folder connected to GitHub, on the right branch, with the hooks on?"""
+    if not run(["git", "--version"]) or run(["git", "rev-parse", "--is-inside-work-tree"]) != "true":
+        report("warn", "This folder isn't a Git repository",
+               "clone it from GitHub as in docs/setup.md, step 5")
+        return
+    remote = run(["git", "remote", "get-url", "origin"])
+    if remote and "github.com" in remote:
+        report("ok", f"Connected to GitHub: {remote}")
+    elif remote:
+        report("info", f"The remote 'origin' is {remote}")
+    else:
+        report("warn", "No GitHub remote yet ('origin')",
+               "Matthew: clone the repository (docs/setup.md, step 5). Michael: docs/github.md, step A")
+    hooks = run(["git", "config", "--get", "core.hooksPath"])
+    if hooks == ".githooks":
+        report("ok", "Git hooks on: generated parts redraw on every commit; pushes to main are stopped")
+    else:
+        report("warn", "The repo's Git hooks aren't switched on yet",
+               "run once in the repo folder:  git config core.hooksPath .githooks")
+    if run(["git", "ls-files", "uv.lock"]):
+        report("ok", "uv.lock is in Git: everyone gets the same library versions")
+    else:
+        report("info", "uv.lock isn't committed yet",
+               "commit it (git add uv.lock): it records the exact library versions")
+    branch = run(["git", "branch", "--show-current"])
+    if branch in ("main", "master"):
+        report("info", f"You're on {branch}: start a week branch before you change things",
+               "git switch -c week-NN   (e.g. week-05)")
+    elif branch:
+        report("ok", f"On branch {branch}")
 
 
 def check_apps() -> None:
@@ -140,7 +167,7 @@ def check_serial_ports() -> None:
     elif ports:
         report("info", "Serial ports found, none look like an Arduino: " + ", ".join(p.device for p in ports))
     else:
-        report("info", "No serial ports - plug in your Arduino when you get to 05_Output_Arduino")
+        report("info", "No serial ports - plug in your Arduino when you get to modules/05_Output_Arduino")
 
 
 def check_camera(index: int) -> None:
@@ -170,6 +197,7 @@ def main() -> int:
     check_python()
     check_libraries()
     check_tools()
+    check_git_and_github()
     check_apps()
     check_serial_ports()
     if args.camera:
@@ -178,9 +206,12 @@ def main() -> int:
     fails, warns = results.count("fail"), results.count("warn")
     print(f"\nSummary: {results.count('ok')} OK, {warns} warnings, {fails} problems.")
     if fails == 0:
-        print("You're ready. Next: README.md -> 'First day'.")
+        print("You're ready. Next: weeks/week-00_setup/README.md, then your first pull request.")
     return 1 if fails else 0
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):  # UTF-8 with \n line endings, even through a Windows pipe
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace", newline="\n")
     sys.exit(main())

@@ -44,17 +44,17 @@ packages = ["src/bootcamp"]
 
 [tool.pytest.ini_options]
 # `uv run pytest` on its own runs the repo-health tests in tests/.
-# Check one module's exercises with e.g. `uv run pytest 01_Python`.
+# Check one module's exercises with e.g. `uv run pytest modules/01_Python`.
 testpaths = ["tests"]
 addopts = "--import-mode=importlib"
 # Folders whose .py files tests can import directly.
 pythonpath = [
     "tools",
-    "01_Python/demo",
-    "01_Python/exercises",
-    "02_Claude/exercises",
-    "03_Input_OpenCV/demo",
-    "03_Input_OpenCV/exercises",
+    "modules/01_Python/demo",
+    "modules/01_Python/exercises",
+    "modules/02_Claude/exercises",
+    "modules/03_Input_OpenCV/demo",
+    "modules/03_Input_OpenCV/exercises",
 ]
 
 [tool.ruff]
@@ -70,7 +70,7 @@ select = ["E4", "E7", "E9", "F"]
 [tool.ruff.lint.per-file-ignores]
 # TouchDesigner and Grasshopper scripts use names (op, me, inputs...) that only
 # exist inside those programs, so "undefined name" warnings are expected there.
-"04_Interaction_TouchDesigner/**/*.py" = ["F821"]
+"modules/04_Interaction_TouchDesigner/**/*.py" = ["F821"]
 "**/gh_*.py" = ["F821"]
 # Exercise worksheets import what the solution will need, before it is written.
 "**/exercises/*.py" = ["F401"]

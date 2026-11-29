@@ -1,0 +1,152 @@
+<svg viewBox="0 0 800 482" width="800" height="482" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tracks-title tracks-desc">
+<title id="tracks-title">Every task, by track and week</title>
+<desc id="tracks-desc">A grid of the 8 tracks against the 11 weeks. Each task is a dot in its track&#x27;s row and its week&#x27;s column: filled when done, half filled while in progress, an open ring when still to do, and a dashed ring when optional.</desc>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+<marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.1)"/></pattern>
+</defs>
+<rect width="100%" height="100%" rx="10" fill="#f5f5f5"/>
+<rect width="100%" height="100%" rx="10" fill="url(#dots)" opacity="0.55"/>
+<rect x="377.82" y="64" width="43.27" height="308" fill="rgba(45,49,66,0.035)"/>
+<rect x="421.09" y="64" width="43.27" height="308" fill="rgba(45,49,66,0.035)"/>
+<rect x="16" y="76" width="768" height="300" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<line x1="24" y1="120" x2="776" y2="120" stroke="rgba(45,49,66,0.06)" stroke-width="0.6"/>
+<line x1="24" y1="156" x2="776" y2="156" stroke="rgba(45,49,66,0.06)" stroke-width="0.6"/>
+<line x1="24" y1="192" x2="776" y2="192" stroke="rgba(45,49,66,0.06)" stroke-width="0.6"/>
+<line x1="24" y1="228" x2="776" y2="228" stroke="rgba(45,49,66,0.06)" stroke-width="0.6"/>
+<line x1="24" y1="264" x2="776" y2="264" stroke="rgba(45,49,66,0.06)" stroke-width="0.6"/>
+<line x1="24" y1="300" x2="776" y2="300" stroke="rgba(45,49,66,0.06)" stroke-width="0.6"/>
+<line x1="24" y1="336" x2="776" y2="336" stroke="rgba(45,49,66,0.06)" stroke-width="0.6"/>
+<line x1="291.27" y1="64" x2="291.27" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="334.55" y1="64" x2="334.55" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="377.82" y1="64" x2="377.82" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="421.09" y1="64" x2="421.09" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="464.36" y1="64" x2="464.36" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="507.64" y1="64" x2="507.64" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="550.91" y1="64" x2="550.91" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="594.18" y1="64" x2="594.18" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="637.45" y1="64" x2="637.45" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="680.73" y1="64" x2="680.73" y2="372" stroke="rgba(45,49,66,0.05)" stroke-width="0.6"/>
+<line x1="248" y1="64" x2="724" y2="64" stroke="rgba(45,49,66,0.2)" stroke-width="0.8"/>
+<line x1="248" y1="24" x2="248" y2="372" stroke="rgba(45,49,66,0.2)" stroke-width="0.8"/>
+<text x="776" y="56" fill="#4f5d75" font-size="7.5" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" text-anchor="end" letter-spacing="0.14em">DONE</text>
+<text x="269.64" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Nov</text>
+<text x="377.82" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Dec 2026</text>
+<line x1="291.27" y1="24" x2="291.27" y2="62" stroke="rgba(45,49,66,0.12)" stroke-width="0.8"/>
+<text x="550.91" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Jan 2027</text>
+<line x1="464.36" y1="24" x2="464.36" y2="62" stroke="rgba(45,49,66,0.12)" stroke-width="0.8"/>
+<text x="680.73" y="36" fill="#2d3142" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">Feb 2027</text>
+<line x1="637.45" y1="24" x2="637.45" y2="62" stroke="rgba(45,49,66,0.12)" stroke-width="0.8"/>
+<text x="269.64" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">30</text>
+<text x="312.91" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">7</text>
+<text x="356.18" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">14</text>
+<text x="399.45" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">21</text>
+<text x="442.73" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">28</text>
+<text x="486" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">4</text>
+<text x="529.27" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">11</text>
+<text x="572.55" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">18</text>
+<text x="615.82" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">25</text>
+<text x="659.09" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">1</text>
+<text x="702.36" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">8</text>
+<text x="24" y="106" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">F</text>
+<text x="48" y="106" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Foundations</text>
+<text x="776" y="106" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/6</text>
+<text x="24" y="142" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">P</text>
+<text x="48" y="142" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Python and design</text>
+<text x="776" y="142" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/9</text>
+<text x="24" y="178" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">C</text>
+<text x="48" y="178" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Claude</text>
+<text x="776" y="178" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/6</text>
+<text x="24" y="214" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">V</text>
+<text x="48" y="214" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Vision</text>
+<text x="776" y="214" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/6</text>
+<text x="24" y="250" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">T</text>
+<text x="48" y="250" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">TouchDesigner</text>
+<text x="776" y="250" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/12</text>
+<text x="24" y="286" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">A</text>
+<text x="48" y="286" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Arduino</text>
+<text x="776" y="286" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/9</text>
+<text x="24" y="322" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">R</text>
+<text x="48" y="322" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">References</text>
+<text x="776" y="322" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/10</text>
+<text x="24" y="358" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">X</text>
+<text x="48" y="358" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Capstone</text>
+<text x="776" y="358" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/5</text>
+<g><title>F1 · Install and check every tool · to do</title><circle cx="257" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>F2 · First branch, commit and pull request · to do</title><circle cx="266" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>F3 · The VS Code and terminal tour · to do</title><circle cx="300.27" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>F4 · Markdown (ex03) · to do</title><circle cx="309.27" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>F5 · Add a library with uv (ex04) · to do</title><circle cx="318.27" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>F6 · Resolve a merge conflict (ex05) · to do</title><circle cx="327.27" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P1 · Façade grid (ex01) · to do</title><circle cx="300.27" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P2 · Stairs (ex02) · to do</title><circle cx="309.27" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P3 · Room acoustics, your first class (ex03) · to do</title><circle cx="318.27" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P9 · Automate the Boring Stuff: the basics · to do</title><circle cx="327.27" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="0.9" stroke-dasharray="2,1.5"/></g>
+<g><title>P4 · Power budget (ex04) · to do</title><circle cx="343.55" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P5 · Files and JSON (ex05) · to do</title><circle cx="352.55" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P8 · The parametric auditorium (demo) · to do</title><circle cx="361.55" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P6 · COMPAS geometry (ex06) · to do</title><circle cx="370.55" cy="132" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>P7 · A canopy in Grasshopper (ex07) · to do</title><circle cx="343.55" cy="144" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>C1 · Claude Code 101 · to do</title><circle cx="257" cy="168" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>C2 · Repo tour and fact-check · to do</title><circle cx="300.27" cy="168" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>C3 · The hint ladder · to do</title><circle cx="309.27" cy="168" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>C4 · Spot the bug · to do</title><circle cx="473.36" cy="168" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>C5 · Plan mode · to do</title><circle cx="516.64" cy="168" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>C6 · Your own skill, and your thesis CLAUDE.md · to do</title><circle cx="689.73" cy="168" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>V1 · Camera basics (ex01) · to do</title><circle cx="473.36" cy="204" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>V2 · Colour tracking (ex02) · to do</title><circle cx="482.36" cy="204" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>V3 · Motion detection (ex03) · to do</title><circle cx="491.36" cy="204" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>V6 · Play with the presence demo · to do</title><circle cx="500.36" cy="204" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="0.9" stroke-dasharray="2,1.5"/></g>
+<g><title>V4 · Send OSC (ex04) · to do</title><circle cx="516.64" cy="204" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>V5 · A pinch switch (ex05) · to do</title><circle cx="525.64" cy="204" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T1 · Install TouchDesigner, first videos · to do</title><circle cx="343.55" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T2 · TouchDesigner course: interface and TOPs · to do</title><circle cx="386.82" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T3 · TouchDesigner course: CHOPs · to do</title><circle cx="430.09" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T4 · A breathing room (ex01, part B) · to do</title><circle cx="473.36" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T5 · Demo build, parts A to C · to do</title><circle cx="516.64" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T6 · OSC from your own Python (ex03) · to do</title><circle cx="525.64" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T12 · TouchDesigner talks back · to do</title><circle cx="534.64" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="0.9" stroke-dasharray="2,1.5"/></g>
+<g><title>T7 · Audio-reactive, and a room&#x27;s reverberation (ex02) · to do</title><circle cx="559.91" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T8 · Demo build, parts D and E · to do</title><circle cx="603.18" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T9 · A louvre that reacts to people (ex04) · to do</title><circle cx="612.18" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T10 · A cue system (ex05) · to do</title><circle cx="621.18" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>T11 · Projection mapping onto a model (ex06) · to do</title><circle cx="630.18" cy="240" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="0.9" stroke-dasharray="2,1.5"/></g>
+<g><title>A1 · Blink your name (ex01) · to do</title><circle cx="559.91" cy="276" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>A2 · Fade without delay (ex02) · to do</title><circle cx="568.91" cy="276" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>A3 · A knob (ex03) · to do</title><circle cx="577.91" cy="276" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>A4 · A servo (ex04) · to do</title><circle cx="586.91" cy="276" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>A5 · A distance sensor (ex05) · to do</title><circle cx="559.91" cy="288" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>A9 · An idle sweep for the servo · to do</title><circle cx="568.91" cy="288" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="0.9" stroke-dasharray="2,1.5"/></g>
+<g><title>A8 · The serial bridge (demo) · to do</title><circle cx="603.18" cy="276" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>A6 · Python moves a servo (ex06) · to do</title><circle cx="612.18" cy="276" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>A7 · An LED strip (ex07) · to do</title><circle cx="621.18" cy="276" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="0.9" stroke-dasharray="2,1.5"/></g>
+<g><title>R1 · Read Levin (2006), with a reading note · to do</title><circle cx="386.82" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R2 · First precedent analysis · to do</title><circle cx="395.82" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R3 · Second reading, with a note · to do</title><circle cx="430.09" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R4 · Second precedent analysis · to do</title><circle cx="439.09" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R9 · Go and see something · to do</title><circle cx="448.09" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="0.9" stroke-dasharray="2,1.5"/></g>
+<g><title>R5 · Precedent of the week · to do</title><circle cx="473.36" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R6 · Precedent of the week · to do</title><circle cx="516.64" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R7 · Precedent of the week · to do</title><circle cx="559.91" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R8 · Precedent of the week · to do</title><circle cx="603.18" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>R10 · Position statement · to do</title><circle cx="646.45" cy="312" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>X1 · Capstone proposal · to do</title><circle cx="646.45" cy="348" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>X2 · The ugliest version that works · to do</title><circle cx="655.45" cy="348" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>X3 · Make it good, test it with two people · to do</title><circle cx="689.73" cy="348" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>X4 · Video and project README · to do</title><circle cx="698.73" cy="348" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>X5 · The crit · to do</title><circle cx="707.73" cy="348" r="3.6" fill="#ffffff" stroke="#bf4520" stroke-width="1.1"/></g>
+<line x1="24" y1="396" x2="776" y2="396" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<text x="24" y="412" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" font-weight="500" letter-spacing="0.18em">LEGEND</text>
+<circle cx="32" cy="432" r="4.5" fill="#2d3142"/>
+<text x="48" y="435" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">Done</text>
+<circle cx="101.6" cy="432" r="4.5" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/><path d="M101.6,427.5 A4.5,4.5 0 0 0 101.6,436.5 Z" fill="#2d3142"/>
+<text x="117.6" y="435" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">Doing</text>
+<circle cx="176.6" cy="432" r="4.5" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/>
+<text x="192.6" y="435" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">To do</text>
+<circle cx="251.6" cy="432" r="4.5" fill="#ffffff" stroke="#bf4520" stroke-width="1.1"/>
+<text x="267.6" y="435" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">The crit</text>
+<rect x="334.8" y="426" width="16" height="12" rx="2" fill="rgba(45,49,66,0.05)"/>
+<text x="358.8" y="435" fill="#4f5d75" font-size="9" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif">Holiday weeks</text>
+<text x="24" y="458" fill="#4f5d75" font-size="13" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-style="italic">Every task is a dot in its track and week; a dashed ring is optional (could).</text>
+</svg>

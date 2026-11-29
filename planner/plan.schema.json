@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "The bootcamp plan",
+  "description": "The master plan of Matthew's Summer Bootcamp (planner/plan.json). tools/planner.py checks it too.",
+  "type": "object",
+  "required": ["phases", "tracks", "weeks", "tasks"],
+  "properties": {
+    "about": {"type": "string"},
+    "units": {
+      "type": "object",
+      "properties": {
+        "session_hours": {"type": "number", "description": "How long one session (S) is, in hours."},
+        "note": {"type": "string"}
+      }
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Z]$"},
+          "title": {"type": "string"},
+          "summary": {"type": "string"}
+        }
+      }
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Z]$", "description": "The first letter of the track's task ids."},
+          "title": {"type": "string"},
+          "folder": {"type": "string"}
+        }
+      }
+    },
+    "routines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "when", "minutes", "who", "what"],
+        "properties": {
+          "id": {"type": "string"},
+          "title": {"type": "string"},
+          "when": {"type": "string"},
+          "minutes": {"type": "number"},
+          "who": {"type": "string"},
+          "what": {"type": "string"}
+        }
+      }
+    },
+    "weeks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["week", "slug", "title", "phase", "start", "end", "capacity", "goal"],
+        "properties": {
+          "week": {"type": "integer", "minimum": 0},
+          "slug": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "The folder is weeks/week-NN_slug."},
+          "title": {"type": "string"},
+          "phase": {"type": "string"},
+          "start": {"type": "string", "format": "date", "description": "A Monday, YYYY-MM-DD."},
+          "end": {"type": "string", "format": "date", "description": "The Sunday after it."},
+          "capacity": {"type": "number", "description": "Sessions available this week."},
+          "goal": {"type": "string"}
+        }
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "week", "track", "title", "text", "effort", "needs", "link", "output", "priority", "status"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Z][0-9]+$", "description": "The track's letter and a number, like V2."},
+          "week": {"type": "integer", "minimum": 0},
+          "track": {"type": "string", "pattern": "^[A-Z]$"},
+          "title": {"type": "string", "description": "Short: it labels the task in tables and cards."},
+          "text": {"type": "string"},
+          "effort": {"type": "number", "minimum": 0, "description": "In sessions (S) of about three hours."},
+          "needs": {"type": "array", "items": {"type": "string", "pattern": "^[A-Z][0-9]+$"}},
+          "link": {"type": "string", "description": "The material, as a path from the repository's root."},
+          "output": {"type": "string"},
+          "priority": {"enum": ["must", "should", "could"]},
+          "status": {"enum": ["open", "doing", "done", "dropped"]},
+          "done_on": {"type": "string", "format": "date"},
+          "focal": {"type": "boolean", "description": "The one task the figures highlight."}
+        }
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@ without standing in front of a camera.
     uv run python tools/osc_test_sender.py            # 30 messages per second to port 7000
     uv run python tools/osc_test_sender.py --dry-run  # print instead of sending
 
-It sends the same addresses as the real demos in 03_Input_OpenCV/demo, with
+It sends the same addresses as the real demos in modules/03_Input_OpenCV/demo, with
 values that drift smoothly like a person walking around:
 
     /presence_amount  /presence_x  /presence_y

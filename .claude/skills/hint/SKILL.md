@@ -8,7 +8,7 @@ Matthew is stuck on a bootcamp exercise: $ARGUMENTS
 
 Get him unstuck while **he** writes the code.
 
-1. Find the exercise (search the `*/exercises/` folders for the name) and, for Python exercises, its test file in `exercises/tests/`. Read both, and read his current code.
+1. Find the exercise (search the `modules/*/exercises/` folders for the name) and, for Python exercises, its test file in `exercises/tests/`. Read both, and read his current code.
 2. For Python exercises, run its tests (`uv run pytest <test file> -q`) to see exactly what fails.
 3. If you haven't asked yet in this conversation, ask one short question: what has he tried, or what does he think the function should do? Wait for the answer.
 4. Give **one** hint at the lowest level that will help, say which level it is ("Hint 1 of 3"), then stop:
