@@ -7,7 +7,7 @@ This is where you start every week. Open the folder for the current week (the da
 <!-- planner:index · generated from planner/plan.json by tools/planner.py; change the plan, not this block -->
 | Week | Dates | Focus | Load | Core done |
 |---|---|---|---|---|
-| [0](week-00_setup/) | 30 Nov – 6 Dec | Setup | 3 of 3 S | 0 of 2 |
+| [0](week-00_setup/) | 30 Nov – 6 Dec | Setup | 3 of 3 S | 1 of 2 |
 | [1](week-01_foundations/) | 7–13 Dec | Foundations | 3.75 of 5 S | 0 of 9 |
 | [2](week-02_python-and-design/) | 14–20 Dec | Python and design | 4.5 of 5 S | 0 of 5 |
 | [3](week-03_holiday-reading/) | 21–27 Dec | Holiday: reading | 2 of 2 S | 0 of 3 |

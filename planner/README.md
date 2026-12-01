@@ -32,7 +32,7 @@ These come from the way Michael plans his PhD:
 <!-- planner:overview · generated from planner/plan.json by tools/planner.py; change the plan, not this block -->
 | Phase | Week | Dates | Focus | Goal | Load | Core done |
 |---|---|---|---|---|---|---|
-| A | [0](../weeks/week-00_setup/) | 30 Nov – 6 Dec | Setup | Every tool installed and checked, and your first pull request merged. | 3 of 3 S | 0 of 2 |
+| A | [0](../weeks/week-00_setup/) | 30 Nov – 6 Dec | Setup | Every tool installed and checked, and your first pull request merged. | 3 of 3 S | 1 of 2 |
 | A | [1](../weeks/week-01_foundations/) | 7–13 Dec | Foundations | Work like a developer: VS Code, the terminal, Git branches, Markdown, uv; and Python up to your first class. | 3.75 of 5 S | 0 of 9 |
 | A | [2](../weeks/week-02_python-and-design/) | 14–20 Dec | Python and design | From Python objects to geometry in Rhino: the auditorium demo, COMPAS and Grasshopper. | 4.5 of 5 S | 0 of 5 |
 | B | [3](../weeks/week-03_holiday-reading/) | 21–27 Dec | Holiday: reading | A light week: read Levin on computer vision, analyse a precedent, start TouchDesigner's official course. | 2 of 2 S | 0 of 3 |
@@ -44,7 +44,7 @@ These come from the way Michael plans his PhD:
 | D | [9](../weeks/week-09_capstone-build/) | 1–7 Feb | Capstone: build | A proposal agreed with Michael, then the ugliest version of your capstone that works end to end. | 3.5 of 5 S | 0 of 3 |
 | D | [10](../weeks/week-10_capstone-crit/) | 8–14 Feb | Capstone: crit | Make it good, test it with two people, document it, and present it at the crit. | 4 of 5 S | 0 of 3 |
 
-**0 of 63 tasks done.** 63 tasks in the plan; 49 must, 7 should, 7 could.
+**1 of 63 tasks done.** 63 tasks in the plan; 49 must, 7 should, 7 could.
 <!-- /planner:overview -->
 
 | Phase | What it's for |

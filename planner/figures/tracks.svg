@@ -51,7 +51,7 @@
 <text x="702.36" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="middle">8</text>
 <text x="24" y="106" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">F</text>
 <text x="48" y="106" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Foundations</text>
-<text x="776" y="106" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/6</text>
+<text x="776" y="106" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">1/6</text>
 <text x="24" y="142" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">P</text>
 <text x="48" y="142" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Python and design</text>
 <text x="776" y="142" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/9</text>
@@ -73,7 +73,7 @@
 <text x="24" y="358" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace">X</text>
 <text x="48" y="358" fill="#2d3142" font-size="11" font-family="'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Capstone</text>
 <text x="776" y="358" fill="#5a6580" font-size="9" font-family="'Geist Mono', ui-monospace, 'SF Mono', Consolas, Menlo, monospace" text-anchor="end">0/5</text>
-<g><title>F1 · Install and check every tool · to do</title><circle cx="257" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
+<g><title>F1 · Install and check every tool · ✓ done</title><circle cx="257" cy="96" r="3.6" fill="#2d3142"/></g>
 <g><title>F2 · First branch, commit and pull request · to do</title><circle cx="266" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
 <g><title>F3 · The VS Code and terminal tour · to do</title><circle cx="300.27" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>
 <g><title>F4 · Markdown (ex03) · to do</title><circle cx="309.27" cy="96" r="3.6" fill="#ffffff" stroke="#2d3142" stroke-width="1.1"/></g>

@@ -25,11 +25,11 @@ Three sessions this week. The order matters.
 <!-- planner:tasks · generated from planner/plan.json by tools/planner.py; change the plan, not this block -->
 | ID | Task | Est. | Needs | Material | Output | Priority | Status |
 |---|---|---|---|---|---|---|---|
-| F1 | Install and check every tool | 2 S | — | [setup.md](../../docs/setup.md) | check_setup.py: no [FAIL] | must | to do |
+| F1 | Install and check every tool | 2 S | — | [setup.md](../../docs/setup.md) | check_setup.py: no [FAIL] | must | ✓ done |
 | F2 | First branch, commit and pull request | 0.5 S | F1 | [first_pull_request.md](../../modules/00_Foundations/demo/first_pull_request.md) | your first PR, merged | must | to do |
 | C1 | Claude Code 101 | 0.5 S | — | [02_Claude](../../modules/02_Claude/README.md) | course finished | should | to do |
 
-**Load:** 3 of 3 sessions planned (must and should). **Progress:** 0 of 2 core tasks done, 0 of 3 in all.
+**Load:** 3 of 3 sessions planned (must and should). **Progress:** 1 of 2 core tasks done, 1 of 3 in all.
 <!-- /planner:tasks -->
 
 ## Done when
