@@ -37,7 +37,7 @@
     {"week": 10, "slug": "capstone-crit", "title": "Capstone: crit", "phase": "D", "start": "2027-02-08", "end": "2027-02-14", "capacity": 5, "goal": "Make it good, test it with two people, document it, and present it at the crit."}
   ],
   "tasks": [
-    {"id": "F1", "week": 0, "track": "F", "title": "Install and check every tool", "text": "Follow the setup guide, steps 1 to 12, until tools/check_setup.py shows no [FAIL].", "effort": 2, "needs": [], "link": "docs/setup.md", "output": "check_setup.py: no [FAIL]", "priority": "must", "status": "open"},
+    {"id": "F1", "week": 0, "track": "F", "title": "Install and check every tool", "text": "Follow the setup guide, steps 1 to 12, until tools/check_setup.py shows no [FAIL].", "effort": 2, "needs": [], "link": "docs/setup.md", "output": "check_setup.py: no [FAIL]", "priority": "must", "status": "done", "done_on": "2026-12-01"},
     {"id": "F2", "week": 0, "track": "F", "title": "First branch, commit and pull request", "text": "The first-pull-request demo; it covers Foundations exercises 1 and 2. Your change is this week's logbook.", "effort": 0.5, "needs": ["F1"], "link": "modules/00_Foundations/demo/first_pull_request.md", "output": "your first PR, merged", "priority": "must", "status": "open"},
     {"id": "C1", "week": 0, "track": "C", "title": "Claude Code 101", "text": "Anthropic's short course on Claude Academy: 12 lessons, about 1.5 hours.", "effort": 0.5, "needs": [], "link": "modules/02_Claude/README.md", "output": "course finished", "priority": "should", "status": "open"},
 
