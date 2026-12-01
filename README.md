@@ -116,11 +116,12 @@ Matthew_Summer_Bootcamp/
 ├── .python-version                        which Python uv uses (3.11, same as TouchDesigner)
 ├── CLAUDE.md                              briefing Claude Code reads at the start of every session
 ├── pyproject.toml                         project recipe: Python version + libraries (managed by uv)
-└── README.md                              start here
+├── README.md                              start here
+└── uv.lock                                exact library versions, written by uv (never edit by hand)
 ```
 
 <details>
-<summary>Show every file (175 files)</summary>
+<summary>Show every file (176 files)</summary>
 
 ```text
 Matthew_Summer_Bootcamp/
@@ -375,7 +376,8 @@ Matthew_Summer_Bootcamp/
 ├── .python-version
 ├── CLAUDE.md
 ├── pyproject.toml
-└── README.md
+├── README.md
+└── uv.lock
 ```
 
 </details>
